@@ -7,6 +7,7 @@ import ThemeSwitcher from '../../ui/ThemeSwitcher';
 import HeaderNavigation from './components/HeaderNavigation';
 import HeaderUserMenu from './components/HeaderUserMenu';
 import HeaderNavigationSkeleton from './components/skeletons/HeaderNavigationSkeleton';
+import HeaderUserMenuSkeleton from './components/skeletons/HeaderUserMenuSkeleton';
 
 export const Header = () => {
   return (
@@ -24,7 +25,7 @@ export const Header = () => {
           <ThemeSwitcher />
         </div>
 
-        <Suspense fallback={null}>
+        <Suspense fallback={<HeaderUserMenuSkeleton />}>
           <HeaderUserMenu />
         </Suspense>
       </div>
