@@ -4,6 +4,10 @@ const nextConfig: NextConfig = {
   /* config options here */
   reactCompiler: true,
 
+  experimental: {
+    agentUpgrade: 'security',
+  },
+
   serverExternalPackages: ['@prisma/client', 'pg', 'prisma'],
 
   turbopack: {
