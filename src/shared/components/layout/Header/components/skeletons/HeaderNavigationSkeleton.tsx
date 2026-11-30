@@ -1,6 +1,6 @@
 import { Skeleton } from '@/shared/components/ui/skeleton';
 
-const DESKTOP_LINK_WIDTHS = ['w-11', 'w-9', 'w-12', 'w-16'] as const;
+const DESKTOP_LINK_WIDTHS = ['w-11', 'w-9', 'w-12'] as const;
 
 export const HeaderNavigationSkeleton = () => {
   return (

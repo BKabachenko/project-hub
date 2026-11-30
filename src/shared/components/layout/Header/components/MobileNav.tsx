@@ -61,6 +61,7 @@ const MobileNav = ({ links }: MobileNavProps) => {
           variant={'ghost'}
           size={'sm'}
           className={'text-muted-foreground hover:text-foreground min-h-9 gap-2'}
+          aria-label='Open navigation menu'
         >
           <Menu className={'size-4'} aria-hidden={true} />
           <span>Menu</span>
@@ -84,7 +85,7 @@ const MobileNav = ({ links }: MobileNavProps) => {
               type={'button'}
               variant={'ghost'}
               size={'icon-sm'}
-              aria-label={'Close menu'}
+              aria-label={'Close navigation menu'}
               className={'text-muted-foreground hover:text-foreground'}
             >
               <X className={'size-4'} aria-hidden={true} />

@@ -45,12 +45,7 @@ const HeaderUserMenu = async () => {
     <div className={'flex flex-row items-center justify-center'}>
       <DropdownMenu>
         <DropdownMenuTrigger asChild>
-          <Button
-            variant='ghost'
-            size='icon'
-            className='rounded-full focus-visible:ring-0'
-            aria-label={'User menu'}
-          >
+          <Button variant='ghost' size='icon' className='rounded-lg' aria-label={'User menu'}>
             <Avatar className={'rounded-lg after:border-none'}>
               <AvatarImage
                 src={session.user?.image ?? undefined}
@@ -73,13 +68,8 @@ const HeaderUserMenu = async () => {
           </DropdownMenuGroup>
           <DropdownMenuSeparator />
           <form action={handleSignOut} className={'w-full'}>
-            <DropdownMenuItem asChild>
-              <button
-                type={'submit'}
-                className={
-                  'text-destructive hover:text-destructive w-full cursor-pointer text-start'
-                }
-              >
+            <DropdownMenuItem asChild variant={'destructive'}>
+              <button type={'submit'} className={'w-full cursor-pointer text-start'}>
                 Sign Out
               </button>
             </DropdownMenuItem>

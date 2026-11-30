@@ -2,7 +2,7 @@ import { Suspense } from 'react';
 
 import Link from 'next/link';
 
-import ThemeSwitcher from '../../ui/ThemeSwitcher';
+import ThemeSwitcher from '@/shared/components/ui/ThemeSwitcher';
 
 import HeaderNavigation from './components/HeaderNavigation';
 import HeaderUserMenu from './components/HeaderUserMenu';
